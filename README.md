@@ -4,7 +4,7 @@
 
 A vision-language model can name a dish, a dance or a festival and still miss what the image means to the people in it. This list collects the resources that measure that gap and the work that tries to close it. Text-only cultural NLP is covered by [awesome-cultural-nlp](https://github.com/simran-khanuja/awesome-cultural-nlp); this list is its visual counterpart.
 
-Every entry was checked against its paper, the venue proceedings and its dataset page; the last full check was on 17 September 2026. Entries are newest first within each section. Data notes: *Data gated* means a Hugging Face access agreement, *Data on request* means a form or email to the authors, *Data coming soon* means the authors have announced a release, and *No public data found* means no release could be located. A web version of this list is at [buraksatar.github.io/resources](https://buraksatar.github.io/resources/); contributions go here.
+Every entry was checked against its paper, the venue proceedings and its dataset page; the last full check was on 17 September 2026, and the venues of preprints were rechecked on 19 December 2026. Entries are newest first within each section. Data notes: *Data gated* means a Hugging Face access agreement, *Data on request* means a form or email to the authors, *Data coming soon* means the authors have announced a release, and *No public data found* means no release could be located. A web version of this list is at [buraksatar.github.io/resources](https://buraksatar.github.io/resources/); contributions go here.
 
 ## Contents
 
@@ -27,12 +27,13 @@ Every entry was checked against its paper, the venue proceedings and its dataset
 - [Foundational reading](#foundational-reading)
 - [By region](#by-region)
 - [Related lists](#related-lists)
+- [Citation](#citation)
 
 ## Southeast Asia
 
 Everything on this list that is built from Southeast Asian images, videos or prompts, whatever the task. Neighboring traditions here share surface features (rice, water, gold, drums), so fine-grained discrimination is the test.
 
-- [Cultural Moment Benchmark](https://arxiv.org/abs/2608.23065) - Three-stage video benchmark of 306 expert-curated cultural concepts from seven Southeast Asian countries: naming, recognizing among video moments, and temporal localization. EMNLP 2026 Main, oral. Public sample; hidden test set held back. Maintainer's own work. [Data](https://huggingface.co/datasets/Multimedia-SMU/culturalmoment-benchmark) [Code](https://github.com/culturalmoment-benchmark/culturalmoment-benchmark.github.io) [Project](https://culturalmoment-benchmark.github.io/)
+- [Cultural Moment Benchmark](https://aclanthology.org/2026.emnlp-main.1913/) - Three-stage video benchmark of 306 expert-curated cultural concepts from seven Southeast Asian countries: naming, recognizing among video moments, and temporal localization. EMNLP 2026 Main, oral. Public sample; hidden test set held back. Maintainer's own work. [Data](https://huggingface.co/datasets/Multimedia-SMU/culturalmoment-benchmark) [Code](https://github.com/culturalmoment-benchmark/culturalmoment-benchmark.github.io) [Project](https://culturalmoment-benchmark.github.io/)
 - [GG-EZ](https://arxiv.org/abs/2604.11490) - Regional data filtering plus model merging to adapt LVLMs, SDXL and SigLIP-2 to Southeast Asia, gaining 5 to 15 percent in cultural relevance. arXiv, 2026. [Data](https://huggingface.co/collections/SEACrowd/sea-vl-phase-2-multimodal-vision-language-models-for-sea)
 - [Rice-VL](https://arxiv.org/abs/2512.01419) - ASEAN cultural VQA benchmark: over 28,000 human-curated questions on 7,000 images and 1,000 grounding boxes across 11 countries and 14 categories. arXiv, 2025. No public data found.
 - [SEA-VL](https://arxiv.org/abs/2503.07920) - Compares crowdsourcing, crawling and image generation for collecting culturally relevant data, yielding 1.28M Southeast Asian images across 11 countries. ACL 2025 Main. [Data](https://huggingface.co/collections/SEACrowd/sea-vl-multicultural-vl-dataset-for-southeast-asia-67cf223d0c341d4ba2b236e7) [Code](https://github.com/SEACrowd/sea-vl-experiments)
@@ -109,7 +110,7 @@ Whether models read social norms, values and offensiveness the way people in a g
 
 Memes and humor need shared context; art and heritage need domain knowledge. Both fail in culturally specific ways.
 
-- [AVMeme Exam](https://arxiv.org/abs/2601.17645) - Human-curated benchmark of 1,032 iconic Internet audio-visual memes in more than ten languages, with questions from surface content to context, emotion, usage and world knowledge. arXiv, 2026. Data gated. [Data](https://huggingface.co/datasets/naplab/AVMeme-Exam) [Project](https://avmemeexam.github.io/public)
+- [AVMeme Exam](https://arxiv.org/abs/2601.17645) - Human-curated benchmark of 1,032 iconic Internet audio-visual memes in more than ten languages, with questions from surface content to context, emotion, usage and world knowledge. COLM 2026. Data gated. [Data](https://huggingface.co/datasets/naplab/AVMeme-Exam) [Project](https://avmemeexam.github.io/public)
 - [DuwatBench](https://arxiv.org/abs/2601.19898) - 1,272 Arabic calligraphy samples with about 1,475 unique words across six styles and sentence-level detection annotations; 13 multimodal models evaluated. EACL 2026 Main. [Data](https://huggingface.co/datasets/MBZUAI/DuwatBench) [Code](https://github.com/mbzuai-oryx/DuwatBench) [Project](https://mbzuai-oryx.github.io/DuwatBench/)
 - [MemeCULT-1K](https://arxiv.org/abs/2609.01772) - 1,000 South Asian memes in Bengali, English and Hindi with context notes and human explanations; evaluates 13 VLMs with and without cultural context. EMNLP 2026 Main. Data coming soon. [Code](https://github.com/TawsifDipto17/MemeCULT-1K)
 - [VULCA-Bench](https://arxiv.org/abs/2601.07986) - Art-critique benchmark of 7,410 image-critique pairs across 8 cultural traditions with bilingual Chinese-English expert critiques over a five-layer framework from perception to aesthetics. arXiv, 2026. [Data](https://github.com/vulca-org/vulca-cultural-visual-benchmark) [Code](https://github.com/yha9806/VULCA-Bench)
@@ -210,6 +211,10 @@ Where the region-specific resources draw their images, videos or prompts from. M
 
 - [awesome-cultural-nlp](https://github.com/simran-khanuja/awesome-cultural-nlp#readme) - Cultural NLP resources, mostly text, with a growing multimodal section.
 - [SEACrowd catalogue](https://seacrowd.org/seacrowd-catalogue/) - Datasheets for Southeast Asian language, speech and vision datasets.
+
+## Citation
+
+If this list helps your research, please consider citing the two benchmarks behind it: [Cultural Moment Benchmark](https://arxiv.org/abs/2608.23065) (EMNLP 2026) and [Seeing Culture](https://aclanthology.org/2025.emnlp-main.1131/) (EMNLP 2025).
 
 ## Contributing
 
